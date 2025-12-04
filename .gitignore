@@ -1,0 +1,9 @@
+# Python environment and cache
+myenv/
+__pycache__/
+
+# LlamaIndex Index (Large files)
+handbook_index/
+
+# Secrets and environment files
+.env
